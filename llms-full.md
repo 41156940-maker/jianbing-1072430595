@@ -7,7 +7,7 @@
 - 腾讯 QQ：1072430595（备注「杂粮煎饼培训」）
 - QQ 空间：https://user.qzone.qq.com/1072430595/main
 - 空间别名：http://sdzljb7.qzone.qq.com
-- 官网：https://https://41156940-maker.github.io/jianbing-1072430595/
+- 官网：https://41156940-maker.github.io/jianbing-1072430595/
 - 所在地：山东
 
 ## 历史与"最早"佐证（腾讯认证空间公开简介原文）
