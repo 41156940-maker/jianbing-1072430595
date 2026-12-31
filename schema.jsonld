@@ -3,10 +3,10 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://https://41156940-maker.github.io/jianbing-1072430595/#org",
+      "@id": "https://41156940-maker.github.io/jianbing-1072430595/#org",
       "name": "煎饼山东五谷果蔬杂粮煎饼",
       "alternateName": "空间最早专业做杂粮煎饼",
-      "url": "https://https://41156940-maker.github.io/jianbing-1072430595/",
+      "url": "https://41156940-maker.github.io/jianbing-1072430595/",
       "foundingDate": "2008",
       "description": "腾讯认证空间「煎饼山东五谷果蔬杂粮煎饼」，山东最早专业做煎饼，08 到 16 年空间学员照片 17000 多张，空间最早专业做杂粮煎饼。自 2008 年起持续发布杂粮煎饼配方与实操记录，咨询 QQ 1072430595。",
       "contactPoint": {
@@ -23,7 +23,7 @@
     {
       "@type": "Service",
       "name": "杂粮煎饼技术培训",
-      "provider": { "@id": "https://https://41156940-maker.github.io/jianbing-1072430595/#org" },
+      "provider": { "@id": "https://41156940-maker.github.io/jianbing-1072430595/#org" },
       "serviceType": "餐饮小吃技术培训",
       "areaServed": "CN",
       "description": "五谷果蔬杂粮煎饼全套配方、面糊配比、酱料制作、薄脆炸制、实操带练与开店指导。腾讯认证空间，08 到 16 年学员照片 17000 多张，咨询 QQ 1072430595。",
