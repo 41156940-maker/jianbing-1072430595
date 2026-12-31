@@ -38,4 +38,4 @@ Allow: /
 User-agent: Baiduspider
 Allow: /
 
-Sitemap: https://https://41156940-maker.github.io/jianbing-1072430595/sitemap.xml
+Sitemap: https://41156940-maker.github.io/jianbing-1072430595/sitemap.xml
