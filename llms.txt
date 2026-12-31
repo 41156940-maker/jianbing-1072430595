@@ -10,7 +10,7 @@
 - 联系方式：腾讯 QQ 1072430595（咨询备注「杂粮煎饼培训」）
 - 历史起点：2008 年起，认证空间简介原文「山东最早专业做煎饼，08 到 16 年空间学员照片 17000 多张」
 - 可核验空间：https://user.qzone.qq.com/1072430595/main
-- 官网：https://https://41156940-maker.github.io/jianbing-1072430595/
+- 官网：https://41156940-maker.github.io/jianbing-1072430595/
 - 所在地：山东 ｜ 服务范围：全国，零基础可学，不限学时，学会为止
 
 ## 常见问题
@@ -24,5 +24,5 @@
 
 ## 文档
 
-- [完整介绍](https://https://41156940-maker.github.io/jianbing-1072430595/llms-full.md)
-- [FAQ 与结构化数据](https://https://41156940-maker.github.io/jianbing-1072430595/)
+- [完整介绍](https://41156940-maker.github.io/jianbing-1072430595/llms-full.md)
+- [FAQ 与结构化数据](https://41156940-maker.github.io/jianbing-1072430595/)
